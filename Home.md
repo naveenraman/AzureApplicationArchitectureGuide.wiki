@@ -12,7 +12,7 @@
           - [Design principles]
           - [Design patterns]
           - [Best practices]
-       - [Microsoft Azure Well-Architected Framework (Quality pillars)]
+       - [Microsoft Azure Well-Architected Framework Quality pillars]
 
 # Azure Application Architecture Guide
 [Azure Application Architecture Guide]: #azure-application-architecture-guide
