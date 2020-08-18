@@ -617,4 +617,12 @@ An organization is running HPC Pack on-premises, and uses Azure VMs for burst ca
 
 ## Challenges and Benefits
 [Challenges and Benefits]: #challenges-and-benefits
-
+- *Complexity*:
+  - Is the style too simplistic for your domain?
+  - Risk ending up with a "big ball of mud", because the architecture does not help you to manage dependencies cleanly.
+- *Asynchronous messaging and eventual consistency*:
+  - Asynchronous messaging can be used to decouple services, and increase reliability (because messages can be retried) and scalability.
+  - This also creates challenges in handling eventual consistency, as well as the possibility of duplicate messages.
+- *Inter-service communication*:
+  - As you decompose an application into separate services, there is a risk that communication between services will cause unacceptable latency or create network congestion.
+  - *Manageability*: How hard is it to manage the application, monitor, deploy updates, and so on?
