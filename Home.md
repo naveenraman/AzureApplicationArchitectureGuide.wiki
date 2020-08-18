@@ -31,7 +31,7 @@
 - Immutable infrastructure
 
 ## Workflow to a well architectured cloud application
-[[https://github.com/naveenraman/AzureApplicationArchitectureGuide/tree/master/images/workflow_well_architectured_cloud_application.png]]
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/tree/master/images/workflow_well_architectured_cloud_application.png)
 
 #### [Architecture styles](https://github.com/naveenraman/AzureApplicationArchitectureGuide/wiki/Architecture-Styles)
 What kind of architecture we are building? Like microservice architecture, N-tier application or a big data solution
