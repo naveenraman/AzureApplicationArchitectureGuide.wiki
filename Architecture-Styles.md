@@ -67,7 +67,7 @@
 [N-tier architecture style]: #n-tier-architecture-style
 - Dependencies are managed by dividing the application into logical layers and physical tiers such as presentation, business logic, and data access.
 
-  ![](/images/n_tier.png)
+  ![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/n_tier.png)
 
 - A layer can only call into layers that sit below it.
 - Horizontal layering a liability, it can be hard to introduce changes in one part of the application without touching the rest of the application. Frequent updates are challenging, limiting how quickly new features can be added.
@@ -79,7 +79,7 @@
   A closed layer architecture limits the dependencies between layers.
 
 #### When to use this architecture
-[When to use this architecture]: #when-to-use-this-architecture1
+[When to use this architecture]: #when-to-use-this-architecture
 - N-tier is best fit for migrating existing applications that already use a layered architecture.
 - N-tier is most often seen in **infrastructure as a service (IaaS)** solutions, or application that use a mix of Iaas and managed services.
 - N-tier architecture can be considered for following applications:
@@ -103,9 +103,9 @@
 
 #### Best practices
 [Best practices]: #best-practices
-- Use autoscaling to handle changes in load.
+- Use auto scaling to handle changes in load.
 - Use asynchronous messaging to decouple tiers.
-- Cache semistatic data.
+- Cache semi static data.
 - Configure the database tier for high availability, using a solution such as SQL Server Always On availability groups.
 - Place a web application firewall (WAF) between the front end and the Internet.
 - Place each tier in its own subnet, and use subnets as a security boundary.
@@ -119,14 +119,14 @@
 - Look for places in the architecture where you can use a managed service without significant refactoring like caching, messaging, storage and databases.
 - For higher security, place a network DMZ in front of the application. The DMZ includes network virtual appliances (NVAs) that implement security functionality such as firewalls and packet inspection.
 - For high availability, place two or more network virtual appliances (NVAs) in an availability set, with an external load balancer to distribute Internet requests across the instances.
-- Do not allow direct RDP or SSH access to VMs that are running application code. Instead, operators should log into a jumpbox, also called a bastion host. This is a VM on the network that administrators use to connect to the other VMs. The jumpbox has a network security group that allows RDP or SSH only from approved public IP addresses.
+- Do not allow direct RDP or SSH access to VMs that are running application code. Instead, operators should log into a jumpbox, also called a bastion host. This is a VM on the network that administrators use to connect to the other VMs. The jump box has a network security group that allows RDP or SSH only from approved public IP addresses.
 - You can extend the Azure virtual network to your on-premises network using a site-to-site virtual private network (VPN) or Azure ExpressRoute.
 - If your organization uses Active Directory to manage identity, you may want to extend your Active Directory environment to the Azure VNet.
 - If you need higher availability than the Azure SLA for VMs provides, replicate the application across two regions and use Azure Traffic Manager for failover.
 
 #### Recommendation for N-tier architecture on virtual machines
 [Recommendation for N-tier architecture on virtual machines]: #recommendation-for-n-tier-architecture-on-virtual-machines
-![](/images/n_tier_vms.PNG)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/n_tier_vms.PNG)
 
 - Each tier consists of two or more VMs, placed in an availability set or virtual machine scale set.
 - Multiple VMs provide resiliency in case one VM fails.
@@ -141,7 +141,7 @@
 [Web-Queue-Worker architecture style]: #web-queue-worker-architecture-style
 - The core components of this architecture are a web front end that serves client requests, and a worker that performs resource-intensive tasks, long-running workflows, or batch jobs. The web front end communicates with the worker through a message queue.
 
-![](/images/web_queue_worker.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/web_queue_worker.png)
 
 - Other components that are commonly incorporated into this architecture include:
     - One or more databases.
@@ -187,7 +187,7 @@
 #### Additional considerations
 [Additional considerations]: #additional-considerations
 - Not every transaction has to go through the queue and worker to storage. The web front end can perform simple read/write operations directly. Workers are designed for resource-intensive tasks or long-running workflows. In some cases, you might not need a worker at all.
-- Use the built-in autoscale feature of App Service to scale out the number of VM instances. If the load on the application follows predictable patterns, use schedule-based autoscale. If the load is unpredictable, use metrics-based autoscaling rules.
+- Use the built-in autoscale feature of App Service to scale out the number of VM instances. If the load on the application follows predictable patterns, use schedule-based autoscale. If the load is unpredictable, use metrics-based auto scaling rules.
 - Consider putting the web app and the function app into separate App Service plans. That way, they can be scaled independently.
 - Use separate App Service plans for production and testing. Otherwise, if you use the same plan for production and testing, it means your tests are running on your production VMs.
 - Use deployment slots to manage deployments. This lets you to deploy an updated version to a staging slot, then swap over to the new version. It also lets you swap back to the previous version, if there was a problem with the update.
@@ -195,7 +195,7 @@
 #### Recommendation for Web-Queue-Worker on Azure App Service
 [Recommendation for Web-Queue-Worker on Azure App Service]: #recommendation-for-web-queue-worker-on-azure-app-service
 
-![](/images/web_queue_worker_azure_app_service.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/web_queue_worker_azure_app_service.png)
 
 - The front end is implemented as an Azure App Service web app.
 - The worker is implemented as an Azure Functions app.
@@ -210,7 +210,7 @@
 [Microservices architecture style]: #microservices-architecture-style
 - A microservices architecture consists of a collection of small, autonomous services. Each service is self-contained and should implement a single business capability.
 
-![](/images/microservices.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/microservices.png)
 
 #### What are microservices?
 [What are microservices?]: #what-are-microservices?
@@ -314,7 +314,7 @@
 [Event-driven architecture style]: #event-driven-architecture-style
 - An event-driven architecture consists of event producers that generate a stream of events, and event consumers that listen for the events.
 
-![](/images/event_driven.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/event_driven.png)
 
 - Events are delivered in near real time, so consumers can respond immediately to events as they occur.
 - Producers are decoupled from consumers — a producer doesn't know which consumers are listening.
@@ -364,7 +364,7 @@
 [Big data architecture style]: #big-data-architecture-style
 - A big data architecture is designed to handle the ingestion, processing, and analysis of data that is too large or complex for traditional database systems.
 
-![](/images/big_data.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/big_data.png)
 
 - Big data solutions typically involve one or more of the following types of workload
     - Batch processing of big data sources at rest.
@@ -495,7 +495,7 @@ These options are not mutually exclusive, and many solutions combine open source
 [IoT architecture]: #iot-architecture
 Internet of Things (IoT) is a specialized subset of big data solutions.
 
-![Event-streaming components of the architecture](/images/Iot_architecture.png)
+![Event-streaming components of the architecture](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/Iot_architecture.png)
 
 - The cloud gateway ingests device events at the cloud boundary, using a reliable, low latency messaging system.
 - Devices might send events directly to the cloud gateway, or through a field gateway.
@@ -522,7 +522,7 @@ Internet of Things (IoT) is a specialized subset of big data solutions.
 - Big compute describes large-scale workloads that require a large number of cores, often numbering in the hundreds or thousands. 
 - Scenarios include image rendering, fluid dynamics, financial risk modeling, oil exploration, drug design, and engineering stress analysis, etc.
 
-![](/images/big_compute.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/big_compute.png)
 
 #### Characteristics
 [Characteristics]: #characteristics
@@ -559,39 +559,39 @@ Internet of Things (IoT) is a specialized subset of big data solutions.
 - Provisioning thousands of cores in a timely manner.
 - For tightly coupled tasks, adding more cores can have diminishing returns. You may need to experiment to find the optimum number of cores.
 
-#### Recommedation for Big compute using Azure Batch
-[Recommedation for Big compute using Azure Batch]: #recommedation-for-big-compute-using-azure-batch
+#### Recommendation for Big compute using Azure Batch
+[Recommendation for Big compute using Azure Batch]: #recommedation-for-big-compute-using-azure-batch
 Azure Batch is a managed service for running large-scale high-performance computing (HPC) applications.
 
-![](/images/big_compute_azure_batch.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/big_compute_azure_batch.png)
 
 - Using Azure Batch, you configure a VM pool, and upload the applications and data files.
 - Then the Batch service provisions the VMs, assign tasks to the VMs, runs the tasks, and monitors the progress.
 - Batch can automatically scale out the VMs in response to the workload.
 - Batch also provides job scheduling.
 
-#### Recommedation for Big compute running on Virtual Machines
-[Recommedation for Big compute running on Virtual Machines]: #recommedation-for-big-compute-running-on-virtual-machines
+#### Recommendation for Big compute running on Virtual Machines
+[Recommendation for Big compute running on Virtual Machines]: #recommedation-for-big-compute-running-on-virtual-machines
 Microsoft HPC Pack is used to administer a cluster of VMs, and schedule and monitor HPC jobs.
 
 - We must provision and manage the VMs and network infrastructure.
 - This approach have existing HPC workloads and want to move some or all it to Azure.
 - You can move the entire HPC cluster to Azure, or you can keep your HPC cluster on-premises but use Azure for burst capacity.
 
-#### Recommedation for HPC Pack deployed to Azure
-[Recommedation for HPC Pack deployed to Azure]: #recommedation-for-hpc-pack-deployed-to-azure
+#### Recommendation for HPC Pack deployed to Azure
+[Recommendation for HPC Pack deployed to Azure]: #recommedation-for-hpc-pack-deployed-to-azure
 The HPC cluster is created entirely within Azure.
 
-![](/images/hpc_pack_azure.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/hpc_pack_azure.png)
 
 - The head node provides management and job scheduling services to the cluster.
 - For tightly coupled tasks, use an RDMA network that provides very high bandwidth, low latency communication between VMs.
 
-#### Recommedation for Burst an HPC cluster to Azure
-[Recommedation for Burst an HPC cluster to Azure]: #recommedation-for-burst-an-hpc-cluster-to-azure
+#### Recommendation for Burst an HPC cluster to Azure
+[Recommendation for Burst an HPC cluster to Azure]: #recommedation-for-burst-an-hpc-cluster-to-azure
 An organization is running HPC Pack on-premises, and uses Azure VMs for burst capacity.
 
-![](/images/burst_hpc_cluster_azure.png)
+![](https://github.com/naveenraman/AzureApplicationArchitectureGuide/blob/master/images/burst_hpc_cluster_azure.png)
 
 - The cluster head node is on-premises.
 - ExpressRoute or VPN Gateway connects the on-premises network to the Azure VNet.
