@@ -1,5 +1,3 @@
-Welcome to the Azure Application Architecture Guide wiki!
-
 # Table of Contents
 [Table of Contents]: #table-of-contents
 - [Architecture styles]
