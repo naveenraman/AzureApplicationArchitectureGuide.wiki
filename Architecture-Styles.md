@@ -36,10 +36,10 @@
         - [When to use this architecture]
         - [Benefits]
         - [Challenges]
-        - [Recommedation for Big compute using Azure Batch]
-        - [Recommedation for Big compute running on Virtual Machines]
-        - [Recommedation for HPC Pack deployed to Azure]
-        - [Recommedation for Burst an HPC cluster to Azure]
+        - [Recommendation for Big compute using Azure Batch]
+        - [Recommendation for Big compute running on Virtual Machines]
+        - [Recommendation for HPC Pack deployed to Azure]
+        - [Recommendation for Burst an HPC cluster to Azure]
 
 ## Architecture styles
 [Architecture styles]: #architecture-styles
