@@ -31,7 +31,7 @@
 - Immutable infrastructure
 
 ## Workflow to a well architectured cloud application
-![](images/workflow_well_architectured_cloud_application.png)
+[[https://github.com/naveenraman/AzureApplicationArchitectureGuide/tree/master/images/workflow_well_architectured_cloud_application.png]]
 
 #### [Architecture styles](https://github.com/naveenraman/AzureApplicationArchitectureGuide/wiki/Architecture-Styles)
 What kind of architecture we are building? Like microservice architecture, N-tier application or a big data solution
@@ -43,7 +43,7 @@ Here are the following technology choices are critical:
   2. Data stores: It includes databases but also storage for message queues, caches, logs, and anything else that an application might persist to storage.
   3. Messaging: This technologies enable asynchronous messages between components of the system.
 
-#### Design the architecure
+#### Design the architecture
 After we have chosen the architecture style and the major technology components, now we need to tackle the specific design of your application.
 
 ##### Reference architectures
