@@ -78,6 +78,7 @@
 | | |
 | | |
 
+
 ### Management and Monitoring
 [Management and Monitoring]: #management-and-monitoring
 
@@ -92,13 +93,27 @@
 | | |
 | | |
 | | |
-
+| | |
+| | |
 
 ### Performance and Scalability
 [Performance and Scalability]: #performance-and-scalability
 
 | Pattern | Summary |
 | ----------- | ----------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 | | |
 
 ### Resiliency
@@ -107,12 +122,22 @@
 | Pattern | Summary |
 | ----------- | ----------- |
 | | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+
 
 ### Security
 [Security]: #security
 
 | Pattern | Summary |
 | ----------- | ----------- |
+| | |
+| | |
 | | |
 
 ## Catalog of patterns
