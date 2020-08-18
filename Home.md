@@ -87,8 +87,8 @@ These patterns are repeatable patterns that are proven to solve specific problem
 [Best practices]: #best-practices
 This would cover various design considerations including API design, autoscaling, data partitioning, caching, and so forth.
 
-#### Microsoft Azure Well-Architected Framework (Quality pillars)
-[Microsoft Azure Well-Architected Framework]: #microsoft-azure-well-architected-framework
+#### Microsoft Azure Well-Architected Framework Quality pillars
+[Microsoft Azure Well-Architected Framework Quality pillars]: #microsoft-azure-well-architected-framework-quality-pillars
 A successful cloud application will focus on 5 pillars of software quality:
   - Cost optimization
   - Operational excellence
