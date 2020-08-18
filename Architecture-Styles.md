@@ -442,8 +442,8 @@ These options are not mutually exclusive, and many solutions combine open source
 - *Skillset*ata technologies are highly specialized, and use frameworks and languages that are not typical of more general application architectures.
       e.g. U-SQL language in Azure Data Lake Analytics is based on a combination of Transact-SQL and C#;SQL-based APIs are available for Hive, HBase, and Spark 
 - *Technology maturity*
+    - Many of the technologies used in big data are evolving.
     - While core Hadoop technologies such as Hive and Pig have stabilized, emerging technologies such as Spark introduce extensive changes and enhancements with each new release.
-    - Many big d
     - Managed services such as Azure Data Lake Analytics and Azure Data Factory are relatively young
 - *Security*
     - Big data solutions usually rely on storing all static data in a centralized data lake.
