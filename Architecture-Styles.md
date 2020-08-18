@@ -40,6 +40,8 @@
         - [Recommendation for Big compute running on Virtual Machines]
         - [Recommendation for HPC Pack deployed to Azure]
         - [Recommendation for Burst an HPC cluster to Azure]
+- [Architecture styles as constraints]
+- [Challenges and Benefits]
 
 ## Architecture styles
 [Architecture styles]: #architecture-styles
@@ -595,4 +597,10 @@ An organization is running HPC Pack on-premises, and uses Azure VMs for burst ca
 
 - The cluster head node is on-premises.
 - ExpressRoute or VPN Gateway connects the on-premises network to the Azure VNet.
+
+## Architecture styles as constraints
+[Architecture styles as constraints]: #architecture-styles-as-constraints
+
+## Challenges and Benefits
+[Challenges and Benefits]: #challenges-and-benefits
 
