@@ -600,6 +600,20 @@ An organization is running HPC Pack on-premises, and uses Azure VMs for burst ca
 
 ## Architecture styles as constraints
 [Architecture styles as constraints]: #architecture-styles-as-constraints
+1. An architecture style places constraints on the design, including the set of elements that can appear and the allowed relationships between those elements.
+2. Constraints guide the "shape" of an architecture by restricting the universe of choices. 
+3. When an architecture conforms to the constraints of a particular style, certain desirable properties emerge.
+4. By adhering to these constraints, what emerges is a system where services can be deployed independently, faults are isolated, frequent updates are possible, and it's easy to introduce new technologies into the application.
+5. Before choosing an architecture style, make sure that you understand the underlying principles and constraints of that style.
+
+| Architecture style | Dependency management | Domain type |
+| ----------- | ----------- | ----------- |
+| N-tier | Horizontal tiers divided by subnet | Traditional business domain. Frequency of updates is low |
+| Web-Queue-Worker | Front and backend jobs, decoupled by async messaging | Relatively simple domain with some resource intensive tasks |
+| Microservices | Vertically (functionally) decomposed services that call each other through APIs | Complicated domain. Frequent updates |
+| Event-driven architecture | Producer/consumer. Independent view per sub-system | IoT and real-time systems |
+| Big data | Divide a huge dataset into small chunks. Parallel processing on local datasets | Batch and real-time data analysis. Predictive analysis using ML |
+| Big compute | Data allocation to thousands of cores | Compute intensive domains such as simulation |
 
 ## Challenges and Benefits
 [Challenges and Benefits]: #challenges-and-benefits
