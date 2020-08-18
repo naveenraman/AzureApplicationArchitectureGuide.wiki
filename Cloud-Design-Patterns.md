@@ -21,26 +21,99 @@
 ### Availability
 [Availability]: #availability
 
+| Pattern | Summary |
+| ----------- | ----------- |
+| Deployment Stamps | Deploy multiple independent copies of application components, including data stores |
+| Geodes | Deploy backend services into a set of geographical nodes, each of which can service any client request in any region |
+| Health Endpoint Monitoring | Implement functional checks in an application that external tools can access through exposed endpoints at regular intervals |
+| Queue-Based Load Leveling | Use a queue that acts as a buffer between a task and a service that it invokes, to smooth intermittent heavy loads |
+| Throttling | Control the consumption of resources by an instance of an application, an individual tenant, or an entire service|
+
 ### Data Management
 [Data Management]: #data-management
+
+| Pattern | Summary |
+| ----------- | ----------- |
+| Cache-Aside | Load data on demand into a cache from a data store |
+| CQRS | Segregate operations that read data from operations that update data by using separate interfaces |
+| Event Sourcing | Use an append-only store to record the full series of events that describe actions taken on data in a domain |
+| Index Table | Create indexes over the fields in data stores that are frequently referenced by queries |
+| Materialized View | Generate pre populated views over the data in one or more data stores when the data isn't ideally formatted for required query operations |
+| Sharding | Divide a data store into a set of horizontal partitions or shards |
+| Static Content Hosting | Deploy static content to a cloud-based storage service that can deliver them directly to the client |
+| Valet Key | Use a token or key that provides clients with restricted direct access to a specific resource or service |
 
 ### Design and Implementation
 [Design and Implementation]: #design-and-implementation
 
+| Pattern | Summary |
+| ----------- | ----------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+
+
 ### Messaging
 [Messaging]: #messaging
+
+| Pattern | Summary |
+| ----------- | ----------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 ### Management and Monitoring
 [Management and Monitoring]: #management-and-monitoring
 
+| Pattern | Summary |
+| ----------- | ----------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+
+
 ### Performance and Scalability
 [Performance and Scalability]: #performance-and-scalability
+
+| Pattern | Summary |
+| ----------- | ----------- |
+| | |
 
 ### Resiliency
 [Resiliency]: #resiliency
 
+| Pattern | Summary |
+| ----------- | ----------- |
+| | |
+
 ### Security
 [Security]: #security
+
+| Pattern | Summary |
+| ----------- | ----------- |
+| | |
 
 ## Catalog of patterns
 [Catalog of patterns]: #catalog-of-patterns
